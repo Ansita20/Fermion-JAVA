@@ -1,10 +1,10 @@
-package com.example.learn_spring_framework;
+package com.in28minutes.learn_spring_framework2;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class LearnSpringFrameworkApplicationTests {
+class LearnSpringFramework2ApplicationTests {
 
 	@Test
 	void contextLoads() {

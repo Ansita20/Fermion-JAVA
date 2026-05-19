@@ -1,14 +1,13 @@
-package com.example.learn_spring_framework.game;
+package com.in28minutes.learn_spring_framework2.game;
 
 public class GameRunner {
-	private SuperContraGame game;
-	
-	public GameRunner(SuperContraGame game) {
+	//MarioGame game;
+	GamingConsole game;
+	public GameRunner(GamingConsole game) {
 		this.game = game;
 	}
-
+	
 	public void run() {
-		// TODO Auto-generated method stub
 		System.out.println("Running game: " + game);
 		game.up();
 		game.down();
